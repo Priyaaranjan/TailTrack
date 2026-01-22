@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "558047889443",
+    "firebase_url": "https://tailtrack-6202b-default-rtdb.firebaseio.com",
+    "project_id": "tailtrack-6202b",
+    "storage_bucket": "tailtrack-6202b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:558047889443:android:bcb02de7138d9f892c0996",
+        "android_client_info": {
+          "package_name": "com.example.tailtrack"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "558047889443-lhbv9fugim952n3hqjek8thj9oqif5n7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.tailtrack",
+            "certificate_hash": "70b448e116acb4dd112f7ce2e8d428d6f13b3766"
+          }
+        },
+        {
+          "client_id": "558047889443-reehi75il2ood8rg7cgfojqa6n0pvkes.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCt8R8mXN3_eoOhHE-r1USOGAkKUdxJlzA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "558047889443-reehi75il2ood8rg7cgfojqa6n0pvkes.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "558047889443-vu1mmf602hpf4lee8mis3uilqlka1qqn.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.tailtrack"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
